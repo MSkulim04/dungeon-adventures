@@ -2,7 +2,7 @@
 
 **Zespół:** [imię i nazwisko], [imię i nazwisko]
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
-**Strona projektu:** [(https://mskulim04.github.io/dungeon-adventures/)]
+**Strona projektu:** https://mskulim04.github.io/dungeon-adventures/
 
 > [!NOTE]
 > **Na laboratorium:** instrukcje krok po kroku są w [podręczniku laboratorium](docs/podrecznik/README.md).
