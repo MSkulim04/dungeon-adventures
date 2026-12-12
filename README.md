@@ -1,6 +1,6 @@
 # Dungeon Adventures
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** Michał Skulimowski
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
 **Strona projektu:** https://mskulim04.github.io/dungeon-adventures/
 
