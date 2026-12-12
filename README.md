@@ -1,4 +1,4 @@
-# [Tytuł projektu]
+# Dungeon Adventures
 
 **Zespół:** [imię i nazwisko], [imię i nazwisko]
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
